@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Minimalist dark brand color background matching the UI -->
+  <rect width="512" height="512" rx="128" fill="#54657e" />
+  
+  <g transform="translate(256, 256)">
+    <!-- Back Tag (Slightly rotated left, colored light brand gray) -->
+    <g transform="rotate(-15) translate(-40, -20)" fill="#e1e7f0">
+      <!-- Tag outline -->
+      <path d="M 0,-110 L 90,-20 L 90,110 L -90,110 L -90,-20 Z" />
+      <!-- Tag Hole -->
+      <circle cx="0" cy="-50" r="16" fill="#54657e" />
+    </g>
+    
+    <!-- Front Tag (Straight, colored white) -->
+    <g transform="translate(10, 20)" fill="#ffffff" filter="drop-shadow(0px 8px 12px rgba(0,0,0,0.15))">
+      <!-- Tag outline -->
+      <path d="M 0,-110 L 90,-20 L 90,110 L -90,110 L -90,-20 Z" />
+      <!-- Tag Hole -->
+      <circle cx="0" cy="-50" r="16" fill="#54657e" />
+      <!-- Decorative lines inside the front tag to look like receipt/comparison data -->
+      <rect x="-40" y=" -5" width="80" height="12" rx="6" fill="#54657e" opacity="0.3" />
+      <rect x="-40" y=" 25" width="50" height="12" rx="6" fill="#54657e" opacity="0.3" />
+      <!-- Highlight or best deal checkmark on the front tag -->
+      <path d="M -30,70 L -10,90 L 30,50" fill="none" stroke="#10B981" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>
